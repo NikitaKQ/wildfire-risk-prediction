@@ -1,0 +1,11 @@
+local/
+data/
+*.sqlite*
+*.cbm
+*.pkl
+*.joblib
+.ipynb_checkpoints/
+__pycache__/
+.DS_Store
+.venv/
+catboost_info/
