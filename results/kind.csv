@@ -1,0 +1,5 @@
+group,n,large,selected,found,miss,recall,precision,rate,area_share
+FN,2698,2698,0,0,2698,0.0,,0.0,0.0
+FP,18872,0,18872,0,0,,0.0,1.0,
+TN,193212,0,0,0,0,,,0.0,
+TP,2897,2897,2897,2897,0,1.0,1.0,1.0,1.0
